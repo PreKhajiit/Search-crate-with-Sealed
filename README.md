@@ -1,3 +1,5 @@
+![preview](./About/Preview.png)
+
 #  Search Crate with (Sealed)
 
 just simple mod add (Sealed) to openable container.
