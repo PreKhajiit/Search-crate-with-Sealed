@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!-- EN: component box -->
+  <AncientBox_ComponentIndustrial.label>Component box (Sealed)</AncientBox_ComponentIndustrial.label>
+  
+  <!-- EN: advanced component box -->
+  <AncientBox_ComponentSpacer.label>Advanced component box (Sealed)</AncientBox_ComponentSpacer.label>
+  
+  <!-- EN: steel scrap box -->
+  <AncientBox_SteelSlag.label>Steel scrap box (Sealed)</AncientBox_SteelSlag.label>
+  
+  <!-- EN: chemfuel canister -->
+  <AncientChemfuelCanister.label>Chemfuel canister (Sealed)</AncientChemfuelCanister.label>
+  
+  <!-- EN: steel scrap pallet -->
+  <AncientPallet_SteelSlag.label>Steel scrap pallet (Sealed)</AncientPallet_SteelSlag.label>
+  
+  <!-- EN: rusted safe -->
+  <AncientSafe.label>Rusted safe (Sealed)</AncientSafe.label>
+  
+  <!-- EN: sealed container -->
+  <AncientSealedContainer.label>Sealed container (Sealed)</AncientSealedContainer.label>
+  
+  <!-- EN: sealed container -->
+  <AncientSealedContainer_GravshipUpgrade.label>Sealed container (Sealed)</AncientSealedContainer_GravshipUpgrade.label>
+  
+  <!-- EN: sealed crate -->
+  <AncientSealedCrate.label>Sealed crate (Sealed)</AncientSealedCrate.label>
+  
+  <!-- EN: sealed crate -->
+  <AncientSealedCrate_Gravlite.label>Sealed crate (Sealed)</AncientSealedCrate_Gravlite.label>
+  
+  <!-- EN: sealed crate -->
+  <AncientSealedCrate_Shells.label>Sealed crate (Sealed)</AncientSealedCrate_Shells.label>
+  
+  <!-- EN: malfunctioning transport pod -->
+  <MalfunctioningTransportPod.label>Malfunctioning transport pod (Sealed)</MalfunctioningTransportPod.label>
+  
+  <!-- EN: medicine pallet -->
+  <Pallet_Medicine.label>Medicine pallet (Sealed)</Pallet_Medicine.label>
+  
+  <!-- EN: survival meal pallet -->
+  <Pallet_SurvivalMeals.label>Survival meal pallet (Sealed)</Pallet_SurvivalMeals.label>
+  
+  <!-- EN: sealed crate -->
+  <SealedCrate.label>Sealed crate (Sealed)</SealedCrate.label>
+
+</LanguageData>

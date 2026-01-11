@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+
+  <!-- EN: component box -->
+  <AncientBox_ComponentIndustrial.label>부품 상자 (밀봉)</AncientBox_ComponentIndustrial.label>
+  
+  <!-- EN: advanced component box -->
+  <AncientBox_ComponentSpacer.label>고급 부품 상자 (밀봉)</AncientBox_ComponentSpacer.label>
+  
+  <!-- EN: steel scrap box -->
+  <AncientBox_SteelSlag.label>강철 고철 상자 (밀봉)</AncientBox_SteelSlag.label>
+  
+  <!-- EN: chemfuel canister -->
+  <AncientChemfuelCanister.label>화학연료 캔 (밀봉)</AncientChemfuelCanister.label>
+  
+  <!-- EN: steel scrap pallet -->
+  <AncientPallet_SteelSlag.label>강철 고철 팔레트 (밀봉)</AncientPallet_SteelSlag.label>
+  
+  <!-- EN: rusted safe -->
+  <AncientSafe.label>녹슨 금고 (밀봉)</AncientSafe.label>
+  
+  <!-- EN: sealed container -->
+  <AncientSealedContainer.label>밀봉된 용기 (밀봉)</AncientSealedContainer.label>
+  
+  <!-- EN: sealed container -->
+  <AncientSealedContainer_GravshipUpgrade.label>밀봉된 용기 (밀봉)</AncientSealedContainer_GravshipUpgrade.label>
+  
+  <!-- EN: sealed crate -->
+  <AncientSealedCrate.label>밀봉된 상자 (밀봉)</AncientSealedCrate.label>
+  
+  <!-- EN: sealed crate -->
+  <AncientSealedCrate_Gravlite.label>밀봉된 상자 (밀봉)</AncientSealedCrate_Gravlite.label>
+  
+  <!-- EN: sealed crate -->
+  <AncientSealedCrate_Shells.label>밀봉된 상자 (밀봉)</AncientSealedCrate_Shells.label>
+  
+  <!-- EN: malfunctioning transport pod -->
+  <MalfunctioningTransportPod.label>고장난 수송 포드 (밀봉)</MalfunctioningTransportPod.label>
+  
+  <!-- EN: medicine pallet -->
+  <Pallet_Medicine.label>의약품 팔레트 (밀봉)</Pallet_Medicine.label>
+  
+  <!-- EN: survival meal pallet -->
+  <Pallet_SurvivalMeals.label>보존 식량 팔레트 (밀봉)</Pallet_SurvivalMeals.label>
+  
+  <!-- EN: sealed crate -->
+  <SealedCrate.label>밀봉된 상자 (밀봉)</SealedCrate.label>
+
+</LanguageData>

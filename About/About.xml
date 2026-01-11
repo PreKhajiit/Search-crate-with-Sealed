@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Search crate with Sealed</name>
+  <author>PreKhajiit</author>
+  <packageId>PreKhajiit.crateSearchWithSealed</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>
+Locate products faster: Adds a '(Sealed)' tag to boxes. Simply press Z and search for (sealed).
+  </description>
+</ModMetaData>
